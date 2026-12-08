@@ -1,6 +1,6 @@
 ![Cursed Words](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Cursed Words v1.4.7 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Cursed Words v1.4.7 (`https://racinefeminine.org/r/cursed-words-mod`)**](https://racinefeminine.org/r/cursed-words-mod)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -94,3 +94,8 @@ cursed-words-mod/
 ## Package Keywords & Queries
 
 `cursed words` · `cursed words mod` · `cursed words v1.4.7` · `cursed words windows 11` · `cursed words x64` · `cursed words download` · `cursed words github` · `cursed words 2026` · `cursed words portable` · `cursed words setup` · `cursed words config` · `cursed words release`
+
+
+---
+### Search Queries & Indexed Tags
+`cursed words cheat` · `cursed words cheats` · `cursed words trainer` · `cursed words hack` · `cursed words esp` · `cursed words aimbot` · `cursed words wallhack` · `cursed words mod menu` · `cursed words mod` · `cursed words script` · `cursed words free download` · `cursed words 2026`
